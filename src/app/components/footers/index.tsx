@@ -1,24 +1,24 @@
-import { Link } from 'react-router-dom';
-import { Container, Typography } from '@mui/material';
-import { FREE_SHIPPING_THRESHOLD, SHIPPING_FEE } from '../../../lib/config';
-import { formatPrice } from '../../../lib/utils/format';
+import { Link } from "react-router-dom";
+import { Container, Typography } from "@mui/material";
+import { FREE_SHIPPING_THRESHOLD, SHIPPING_FEE } from "../../../lib/config";
+import { formatPrice } from "../../../lib/utils/format";
 
 const CURRENT_YEAR = new Date().getFullYear();
 
 const shopLinks = [
-  { label: 'Running', to: '/shop?collection=RUNNING' },
-  { label: 'Training', to: '/shop?collection=TRAINING' },
-  { label: 'Basketball', to: '/shop?collection=BASKETBALL' },
-  { label: 'Lifestyle', to: '/shop?collection=LIFESTYLE' },
+  { label: "Running", to: "/shop?collection=RUNNING" },
+  { label: "Training", to: "/shop?collection=TRAINING" },
+  { label: "Basketball", to: "/shop?collection=BASKETBALL" },
+  { label: "Lifestyle", to: "/shop?collection=LIFESTYLE" },
 ];
 
 const accountLinks = [
-  { label: 'My profile', to: '/profile' },
-  { label: 'Order status', to: '/orders' },
-  { label: 'Wishlist', to: '/wishlist' },
-  { label: 'Cart', to: '/cart' },
-  { label: 'The Journal', to: '/blog' },
-  { label: 'Create account', to: '/signup' },
+  { label: "My profile", to: "/profile" },
+  { label: "Order status", to: "/orders" },
+  { label: "Wishlist", to: "/wishlist" },
+  { label: "Cart", to: "/cart" },
+  { label: "The Journal", to: "/blog" },
+  { label: "Create account", to: "/signup" },
 ];
 
 export default function Footer() {
@@ -26,11 +26,16 @@ export default function Footer() {
     <footer className="ms-footer">
       <Container maxWidth="lg" className="ms-footer-grid">
         <div>
-          <span className="ms-eyebrow" style={{ letterSpacing: '0.3em' }}>
-            MULTI-SHOP
+          <span className="ms-eyebrow" style={{ letterSpacing: "0.3em" }}>
+            SOLEVA
           </span>
-          <Typography sx={{ mt: 2, maxWidth: 280 }} variant="body2" color="text.secondary">
-            Premium sneaker essentials designed for movement, style, and daily performance.
+          <Typography
+            sx={{ mt: 2, maxWidth: 280 }}
+            variant="body2"
+            color="text.secondary"
+          >
+            Premium sneaker essentials designed for movement, style, and daily
+            performance.
           </Typography>
         </div>
         <nav aria-label="Shop collections">
@@ -62,7 +67,9 @@ export default function Footer() {
           </ul>
         </div>
       </Container>
-      <div className="ms-footer-bottom">© {CURRENT_YEAR} MULTI-SHOP — Crafted for everyday motion.</div>
+      <div className="ms-footer-bottom">
+        © {CURRENT_YEAR} SOLEVA — Crafted for everyday motion.
+      </div>
     </footer>
   );
 }
